@@ -132,11 +132,11 @@ if ($_POST) {
                         </div>
                         <div class="demo-item">
                             <strong>Cliente:</strong><br>
-                            <small>juanda@gmail.com</small>
+                            <small></small>
                         </div>
                         <div class="demo-item">
                             <strong>Técnico:</strong><br>
-                            <small>pauladotor67@gmail.com</small>
+                            <small></small>
                         </div>
                     </div>
                 </div>
